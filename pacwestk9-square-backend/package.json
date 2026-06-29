@@ -1,0 +1,10 @@
+{
+  "name": "pacwestk9-square-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Saves Square cards on file and charges them later for PacWestK9 boarding.",
+  "engines": {
+    "node": ">=18"
+  }
+}
